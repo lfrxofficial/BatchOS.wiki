@@ -1,4 +1,4 @@
 Welcome to the BatchOS wiki!
 
 
-APIS
+[Apis List](https://github.com/lfrxofficial/BatchOS/wiki/apis)
