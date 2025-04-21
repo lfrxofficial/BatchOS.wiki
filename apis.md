@@ -1,7 +1,6 @@
 # API LIST
-***
 
 
-titleapi - api.batchos.titleapi
-externalwindowapi - api.beta.externalwindowapi
-***
+
+* titleapi - api.batchos.titleapi
+* externalwindowapi - api.beta.externalwindowapi
