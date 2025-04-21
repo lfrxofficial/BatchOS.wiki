@@ -1,4 +1,4 @@
-# External window API
+# Title API
 
 * Usage:
 * makes a window title
